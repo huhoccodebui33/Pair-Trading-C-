@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/Admin/Desktop/Learn/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DIXWEBSOCKET_USE_MBED_TLS -DIXWEBSOCKET_USE_TLS -DIXWEBSOCKET_USE_ZLIB -external:IC:\\Users\\Admin\\vcpkg\\installed\\x64-windows\\include -external:IC:\\Users\\Admin\\vcpkg\\installed\\x64-windows\\include\\ixwebsocket -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++20 /FoCMakeFiles\\BitcoinBot.dir\\main.cpp.obj /FdCMakeFiles\\BitcoinBot.dir\\ /FS -c C:\\Users\\Admin\\Desktop\\Learn\\main.cpp",
+  "file": "C:/Users/Admin/Desktop/Learn/main.cpp",
+  "output": "C:/Users/Admin/Desktop/Learn/build/CMakeFiles/BitcoinBot.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Admin/Desktop/Learn/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DIXWEBSOCKET_USE_MBED_TLS -DIXWEBSOCKET_USE_TLS -DIXWEBSOCKET_USE_ZLIB -external:IC:\\Users\\Admin\\vcpkg\\installed\\x64-windows\\include -external:IC:\\Users\\Admin\\vcpkg\\installed\\x64-windows\\include\\ixwebsocket -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++20 /FoCMakeFiles\\BitcoinBot.dir\\boost_demo.cpp.obj /FdCMakeFiles\\BitcoinBot.dir\\ /FS -c C:\\Users\\Admin\\Desktop\\Learn\\boost_demo.cpp",
+  "file": "C:/Users/Admin/Desktop/Learn/boost_demo.cpp",
+  "output": "C:/Users/Admin/Desktop/Learn/build/CMakeFiles/BitcoinBot.dir/boost_demo.cpp.obj"
+},
+{
+  "directory": "C:/Users/Admin/Desktop/Learn/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DIXWEBSOCKET_USE_MBED_TLS -DIXWEBSOCKET_USE_TLS -DIXWEBSOCKET_USE_ZLIB -external:IC:\\Users\\Admin\\vcpkg\\installed\\x64-windows\\include -external:IC:\\Users\\Admin\\vcpkg\\installed\\x64-windows\\include\\ixwebsocket -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++20 /FoCMakeFiles\\BitcoinBot.dir\\parse.cpp.obj /FdCMakeFiles\\BitcoinBot.dir\\ /FS -c C:\\Users\\Admin\\Desktop\\Learn\\parse.cpp",
+  "file": "C:/Users/Admin/Desktop/Learn/parse.cpp",
+  "output": "C:/Users/Admin/Desktop/Learn/build/CMakeFiles/BitcoinBot.dir/parse.cpp.obj"
+}
+]

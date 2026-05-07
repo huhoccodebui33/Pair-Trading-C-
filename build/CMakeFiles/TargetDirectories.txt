@@ -1,0 +1,3 @@
+C:/Users/Admin/Desktop/Learn/build/CMakeFiles/BitcoinBot.dir
+C:/Users/Admin/Desktop/Learn/build/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/Learn/build/CMakeFiles/rebuild_cache.dir
