@@ -7,8 +7,7 @@ set(CMAKE_CXX_STANDARD 20)
 find_package(Boost REQUIRED COMPONENTS system)
 
 find_package(OpenSSL REQUIRED)
-# 2. Tìm IXWebSocket (Cái "ixe" của ông đây)
-find_package(ixwebsocket CONFIG REQUIRED)
+
 find_package(nlohmann_json CONFIG REQUIRED)
 add_executable(BitcoinBot main.cpp boost_demo.cpp parse.cpp statistic.cpp
 )
@@ -18,6 +17,5 @@ target_link_libraries(BitcoinBot PRIVATE
     Boost::system  
     OpenSSL::SSL
     OpenSSL::Crypto
-    ixwebsocket::ixwebsocket
     nlohmann_json::nlohmann_json
 )
