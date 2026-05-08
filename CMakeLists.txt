@@ -10,7 +10,7 @@ find_package(OpenSSL REQUIRED)
 # 2. Tìm IXWebSocket (Cái "ixe" của ông đây)
 find_package(ixwebsocket CONFIG REQUIRED)
 find_package(nlohmann_json CONFIG REQUIRED)
-add_executable(BitcoinBot main.cpp boost_demo.cpp parse.cpp Candle.h parse.h boost_demo.h
+add_executable(BitcoinBot main.cpp boost_demo.cpp parse.cpp statistic.cpp
 )
 
 # 3. Nối tất cả vào dự án

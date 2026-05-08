@@ -1,5 +1,12 @@
 # ninja log v6
-74	6928	7998232969088471	CMakeFiles/BitcoinBot.dir/boost_demo.cpp.obj	dfcac89ab3311d78
-83	2927	7998232969168467	CMakeFiles/BitcoinBot.dir/parse.cpp.obj	3b81a1271eba9bd6
-6928	9411	7998233037620403	BitcoinBot.exe	5acc197cbcdf7620
-64	2760	7998232968988469	CMakeFiles/BitcoinBot.dir/main.cpp.obj	c68e3f8b75745728
+90	2926	7999399891266562	CMakeFiles/BitcoinBot.dir/parse.cpp.obj	3b81a1271eba9bd6
+82	6734	7999399891186491	CMakeFiles/BitcoinBot.dir/boost_demo.cpp.obj	dfcac89ab3311d78
+6355	10045	7999397251101321	BitcoinBot.exe	5acc197cbcdf7620
+73	2734	7999399891096225	CMakeFiles/BitcoinBot.dir/main.cpp.obj	c68e3f8b75745728
+110	975	7999400114167531	CMakeFiles/BitcoinBot.dir/statistic.cpp.obj	28d75a89ad30799d
+79	2736	7999400113851408	CMakeFiles/BitcoinBot.dir/main.cpp.obj	c68e3f8b75745728
+96	2913	7999400114031862	CMakeFiles/BitcoinBot.dir/parse.cpp.obj	3b81a1271eba9bd6
+88	6565	7999400113941756	CMakeFiles/BitcoinBot.dir/boost_demo.cpp.obj	dfcac89ab3311d78
+6566	8881	7999400178722225	BitcoinBot.exe	dd3c348249fa270d
+44	2667	7999400426856154	CMakeFiles/BitcoinBot.dir/parse.cpp.obj	3b81a1271eba9bd6
+2668	4002	7999400453087300	BitcoinBot.exe	dd3c348249fa270d

@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#include "Candle.h"
+#include "Struct_Components.h"
 #include <nlohmann/json.hpp>
 #include "boost_demo.h"
 
@@ -47,3 +47,19 @@ void PrintTable(const vector<Candle>& data){
     }
 }
 
+
+void PrintSpread(const Spread& data){
+    
+    cout << left
+    << setw(22) <<"TimeStamp"
+    << setw(12) << "Different"
+    <<  endl;
+    cout<< string(85, '-') << endl;
+
+    for(int i = 0; i < data.different.size(); i++){
+        cout << left 
+        << setw(22) << data.timestamp[i]
+        << setw(12) << data.different[i]
+        << endl;
+    }
+}
